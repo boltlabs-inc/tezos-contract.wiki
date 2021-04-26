@@ -1,5 +1,3 @@
-# zkChannels smart contract design and entrypoints
-
 ## Origination and Funding
 
 The following figure illustrates the entrypoints and transactions used in a dual funded channel. In this example, a channel designed to hold a total of 20 tez, with 10 tez coming from the customer and 10 tez coming from the merchant. If it were a single funded channel, only the customer would need to add funds.

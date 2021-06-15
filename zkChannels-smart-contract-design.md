@@ -17,10 +17,7 @@ custBal           = sp.tez(0),
 merchBal          = sp.tez(0),
 custFunding       = custFunding,
 merchFunding      = merchFunding,
-status            = sp.string('awaitingFunding'),
-revLock           = revLock,
-selfDelay         = selfDelay,
-delayExpiry       = sp.timestamp(0)
+selfDelay         = selfDelay
 ```
 
 #### `addFunding`
@@ -48,13 +45,9 @@ While the channel status is `‘open’`, `merchClose` can be called by the merc
 
 #### `custClose`
 
-Inputs: `revLock`, `newCustBal`, `newMerchBal`, `merchSig`
-
 At any point while the channel is `'open'`, the customer can broadcast `custClose`, initiating channel closure with the latest balances approved by the merchant. If the customer tries to broadcast an outdated (revoked) balance, the merchant will be able to claim the customer's balance (in addition to their own) by calling `merchDispute` and providing the secret corresponding to `revLock`.
 
 #### `merchDispute`
-
-Input: `revSecret`
 
 `merchDispute` can be called if the merchant has the secret corresponding to the `custClose` state in the smart contract storage. If the secret is valid, the merchant will receive the customer's balance too.
 
@@ -63,7 +56,5 @@ Input: `revSecret`
 `custClaim` can be called by the customer to claim their balance, but only after the delay period from `custClose` has expired.
 
 #### `mutualClose`
-
-Inputs: `channelID`, `custAddr`, `merchAddr`, `newCustBal`, `newMerchBal`, `custSig`, `merchSig`
 
 mutualClose can be called by either the customer or the merchant and allows for an instant withdrawal of the funds. It requires a signature from the merchant and the customer on the final state.

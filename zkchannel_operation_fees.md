@@ -4,51 +4,45 @@ Below are the fees, gas, and storage costs for originating and calling the entry
 
 ```
 originate: 
-            fee: 10636
-            gas: 31251
-            storage_bytes: 7408
-            storage_cost: 1852000
-            total_cost: 1862636
- addFunding: 
-            fee: 3483
-            gas: 32072
+            fee: 10879
+            gas: 32278
+            storage_bytes: 7549
+            storage_cost: 1887250
+            total_cost: 1898129
+addFunding: 
+            fee: 3585
+            gas: 33098
             storage_bytes: 3
             storage_cost: 750
-            total_cost: 4233
- reclaimFunding: 
-            fee: 3672
-            gas: 33953
+            total_cost: 4335
+reclaimFunding: 
+            fee: 3775
+            gas: 34981
             storage_bytes: 0
             storage_cost: 0
-            total_cost: 3672
- expiry: 
-            fee: 3497
-            gas: 32281
+            total_cost: 3775
+expiry:  
+            fee: 3599
+            gas: 33305
             storage_bytes: 4
             storage_cost: 1000
-            total_cost: 4497
- custClose: 
-            fee: 4695
-            gas: 41648
-            storage_bytes: 28
-            storage_cost: 7000
-            total_cost: 11695
- merchDispute: 
-            fee: 3718
-            gas: 34084
-            storage_bytes: 0
-            storage_cost: 0
-            total_cost: 3718
+            total_cost: 4599
+custClose: 
+            fee: 4796
+            gas: 42668
+            storage_bytes: 35
+            storage_cost: 8750
+            total_cost: 13546
 custClaim: 
-            fee: 3669
-            gas: 33970
+            fee: 3771
+            gas: 34996
             storage_bytes: 0
             storage_cost: 0
-            total_cost: 3669
+            total_cost: 3771
  merchClaim: 
-            fee: 3669
-            gas: 33962
+            fee: 3771
+            gas: 34985
             storage_bytes: 0
             storage_cost: 0
-            total_cost: 3669]
+            total_cost: 3771
 ```

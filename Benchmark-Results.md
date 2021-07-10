@@ -25,7 +25,7 @@ This table compares the costs of two versions of the zkChannels contract. The fi
 |                | total_cost (mutez)   |        3,775 |          3,314 |       -461 |
 | custClose      |                      |              |                |            |
 |                | fee (mutez)          |        4,796 |          6,090 |      1,294 |
-|                | gas                  |       42,668 |         43,588 |     -37498 |
+|                | gas                  |       42,668 |         43,588 |        920 |
 |                | storage_bytes        |           35 |             35 |          0 |
 |                | storage_cost (mutez) |        8,750 |          8,750 |          0 |
 |                | total_cost  (mutez)  |       13,546 |         14,840 |      1,294 |

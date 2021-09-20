@@ -91,3 +91,6 @@ Merchant maximum fee (expiry, merchClaim): 6,100 mutez
 | storage_bytes | 0          | 0           | 0      |          nan   |
 | storage_cost  | 0          | 0           | 0      |          nan   |
 | total_cost    | 3,070      | 2,455       | -615   |          -20   |
+
+[0]:https://github.com/boltlabs-inc/tezos-contract/tree/main/zkchannels-contract
+[1]:https://github.com/boltlabs-inc/tezos-contract/tree/optimize-merch-ps-pubkey/zkchannels-contract

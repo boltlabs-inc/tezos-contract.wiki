@@ -14,6 +14,9 @@ The [zkChannels smart contract design](zkChannels-smart-contract-design.md) docu
 For benchmarks on the gas and storage usage based on edo2net, [click here](zkchannel_operation_fees.md). 
 The Edo2net tests can be run on testnet using the [pytezos tests](https://github.com/boltlabs-inc/tezos-contract/tree/main/pytezos-tests).
 
+### Smart contract optimizations
+The [Smart contract optimizations](smart-contract-optimizations.md) document gives a description of how the contract can be optimized for future.
+
 ### Further reading
 
 - Introducing zkChannels on Tezos [blog post](https://medium.com/boltlabs/introducing-zkchannels-on-tezos-c365830b9efd)

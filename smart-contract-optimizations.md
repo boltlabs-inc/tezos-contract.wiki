@@ -41,10 +41,10 @@ Calling entrypoints would be the same as before, however, the data being accesse
 zkChannels protocol
 - Origination - Origination would happen once by the merchant as part of their initial setup.
 - Channel establishment - Instead of the customer originating a new contract, they will create an entry in  the smart contract by calling an entrypoint (e.g. establish) with the arguments from 'Channel specific data' and funding it with the amount specified in customer_balance. If the amount included in the transaction is not equal to customer_balance, the contract will fail the operation. 
-- Closure - When a channel reaches the CLOSEDstate , its entry could be deleted from the contract.
+- Closure - When a channel reaches the CLOSED state, its entry could be deleted from the contract.
  
 ### Other considerations
 - The merchant may want a global expire entrypoint to initiate expiry on all channels, e.g. expireAll.  
 - There is likely a maximum storage size for any smart contract. Some things to consider if so:
-    - It would limit the number of channels a contract could serve. If this is an issue, it may be possible for the merchant originate multiple contracts to serve the same set of customers without compromising the unsinkability of their payments.
-    - Care must be taken to make sure that calling entrypoints does not add any additional bytes to the contract. Otherwise a channel may get stuck if it is unable to close.
+    - It would limit the number of channels a contract could serve. If this is an issue, it may be possible for the merchant originate multiple contracts to serve the same set of customers without compromising the unlinkability of their payments.
+    - Make sure that calling entrypoints does not add any additional bytes to the contract. Otherwise a channel may get stuck if it is unable to close.
